@@ -49,10 +49,6 @@ export function render(ctx) {
                 </ol>
                 <dl class="work-more">
                     <div>
-                        <dt>${t.work.inProgressLabel}</dt>
-                        <dd>${t.work.inProgress}</dd>
-                    </div>
-                    <div>
                         <dt>${t.work.earlyLabel}</dt>
                         <dd>${t.work.early
                             .map((p) => `<a href="${p.href}">${p.name}</a> <a class="muted-link" href="${p.code}" ${EXT}>(${t.work.codeLabel}<span class="visually-hidden"> ${t.ui.external}</span>)</a>`)
@@ -83,10 +79,12 @@ ${flowDiagram(t)}
     const contexts = `
         <section class="section" id="${ids.contexts}" aria-label="${esc(c.space.kicker + ' · ' + c.employer.kicker)}">
             <div class="wrap">
-                <div class="context">
+                <div class="context" id="${ids.space}">
                     <p class="kicker">${c.space.kicker}</p>
                     <h2 class="h3">${c.space.title}</h2>
                     <p class="measure">${c.space.body}</p>
+                    <ul class="site-list" role="list">${c.space.items.map((it) => siteItem(it, ctx)).join('')}
+                    </ul>
                 </div>
                 <div class="context" id="${ids.employer}">
                     <p class="kicker">${c.employer.kicker}</p>

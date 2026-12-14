@@ -10,12 +10,12 @@ export default {
         home: {
             title: 'Jorge Luis Risso Patrón | Frontend Developer Junior — sitios y aplicaciones web',
             description:
-                'Frontend Developer Junior en Panamá. Desarrollo sitios y aplicaciones web para negocios: SpaceOS, SALDO, Comparo360 y sitios para empresas. Disponible para freelance y trabajo remoto.',
+                'Frontend Developer Junior en Panamá. Desarrollo sitios y aplicaciones web para negocios: SpaceOS, SALDO, Comparo360 y sitios publicados como la web de Space Panamá y Bello Monte. Disponible para freelance y trabajo remoto.',
         },
     },
 
     // ids de ancla por idioma (URLs legibles en cada lengua)
-    ids: { work: 'trabajo', featured: 'destacado', contexts: 'contextos', employer: 'empleo', how: 'como-trabajo', about: 'sobre-mi', contact: 'contacto' },
+    ids: { work: 'trabajo', featured: 'destacado', contexts: 'contextos', space: 'space-panama', employer: 'empleo', how: 'como-trabajo', about: 'sobre-mi', contact: 'contacto' },
 
     ui: {
         skip: 'Saltar al contenido',
@@ -69,10 +69,9 @@ export default {
             { route: 'spaceos', name: 'SpaceOS', kind: 'Sistema de gestión interno · Space Panamá', year: '2026', status: 'En uso · privado', stack: 'Next.js · TypeScript · Supabase' },
             { route: 'saldo', name: 'SALDO', kind: 'Producto propio · finanzas personales', year: '2025–26', status: 'Demo pública', stack: 'React · Supabase · Vitest' },
             { route: 'comparo360', name: 'Comparo360', kind: 'Producto propio · comparativas de software', year: '2026', status: 'En línea', stack: 'Astro · TypeScript · SEO' },
+            { anchor: 'space', name: 'Sitios con Space Panamá', kind: 'Web del estudio y Bello Monte', year: '2026', status: 'Publicados', stack: 'Next.js · TypeScript · Netlify' },
             { anchor: 'employer', name: 'Sitios para empresas', kind: 'Empleo anterior · cuatro sitios', year: '2025–26', status: 'Publicados', stack: 'Next.js · React · HTML/CSS/JS' },
         ],
-        inProgressLabel: 'En desarrollo',
-        inProgress: 'Space Web, la nueva web de Space Panamá (Next.js).',
         earlyLabel: 'Primeros proyectos (2025)',
         early: [
             { name: 'Weather App', href: '/weather-app', code: 'https://github.com/Risso-patron/portfolio/tree/main/weather-app' },
@@ -108,7 +107,11 @@ export default {
             kicker: 'Space Panamá',
             title: 'Productos digitales para un estudio creativo',
             body:
-                'Desarrollo los productos digitales de Space Panamá, un estudio creativo: SpaceOS, en uso por el equipo, y la nueva web del estudio, en desarrollo.',
+                'Desarrollo los productos digitales de Space Panamá, un estudio creativo: SpaceOS, en uso por el equipo, la web del estudio y los sitios que el estudio entrega a sus clientes.',
+            items: [
+                { name: 'Space Panamá', gallery: 'spaceweb', image: 'space-web/space-web-00.webp', stack: 'Next.js · React · TypeScript · Vercel', text: 'La web del estudio: sitio editorial con servicios, trabajo organizado por áreas y blog.', href: 'https://www.spaceventos.com/', linkLabel: 'Visitar spaceventos.com' },
+                { name: 'Bello Monte', gallery: 'bellomonte', image: 'bellomonte/bellomonte-00.webp', stack: 'Sitio para cliente · Netlify', text: 'Sitio de una asociación civil que recupera el antiguo cine de Monte Quemado (Argentina) como centro cultural: proyecto, galería, cartelera, historias y formas de colaborar. Hecho a través de Space Panamá.', href: 'https://bellomonte.com.ar/', linkLabel: 'Visitar bellomonte.com.ar' },
+            ],
         },
         employer: {
             kicker: 'Empleo anterior',
@@ -150,7 +153,7 @@ export default {
         title: 'De la gastronomía al desarrollo web.',
         paragraphs: [
             'Soy chef profesional desde 2003. En 2025 empecé mi transición al desarrollo web, de forma autodidacta, con una idea clara: llevar a los proyectos digitales la organización, el ritmo de trabajo y la resolución de problemas que aprendí en cocina.',
-            'Desde entonces desarrollé sitios para empresas en un empleo, construí productos propios como SALDO y Comparo360, y hoy desarrollo las herramientas digitales de Space Panamá.',
+            'Desde entonces desarrollé sitios para empresas en un empleo, construí productos propios como SALDO y Comparo360, y hoy desarrollo las herramientas y los sitios web de Space Panamá.',
             'Sigo siendo junior, y lo digo sin rodeos: lo que muestro aquí está publicado o en uso, y cada caso explica qué parte hice yo.',
         ],
         photoAlt: 'Jorge Luis Risso Patrón trabajando en su computadora',
