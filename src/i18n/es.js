@@ -69,7 +69,7 @@ export default {
             { route: 'spaceos', name: 'SpaceOS', kind: 'Sistema de gestión interno · Space Panamá', year: '2026', status: 'En uso · privado', stack: 'Next.js · TypeScript · Supabase' },
             { route: 'saldo', name: 'SALDO', kind: 'Producto propio · finanzas personales', year: '2025–26', status: 'Demo pública', stack: 'React · Supabase · Vitest' },
             { route: 'comparo360', name: 'Comparo360', kind: 'Producto propio · comparativas de software', year: '2026', status: 'En línea', stack: 'Astro · TypeScript · SEO' },
-            { anchor: 'space', name: 'Sitios con Space Panamá', kind: 'Web del estudio y Bello Monte', year: '2026', status: 'Publicados', stack: 'Next.js · TypeScript · Netlify' },
+            { anchor: 'space', name: 'Sitios con Space Panamá', kind: 'Web del estudio y Bello Monte', year: '2026', status: 'Publicados', stack: 'Next.js · HTML/CSS/JS' },
             { anchor: 'employer', name: 'Sitios para empresas', kind: 'Empleo anterior · cuatro sitios', year: '2025–26', status: 'Publicados', stack: 'Next.js · React · HTML/CSS/JS' },
         ],
         earlyLabel: 'Primeros proyectos (2025)',
@@ -110,7 +110,7 @@ export default {
                 'Desarrollo los productos digitales de Space Panamá, un estudio creativo: SpaceOS, en uso por el equipo, la web del estudio y los sitios que el estudio entrega a sus clientes.',
             items: [
                 { name: 'Space Panamá', gallery: 'spaceweb', image: 'space-web/space-web-00.webp', stack: 'Next.js · React · TypeScript · Vercel', text: 'La web del estudio: sitio editorial con servicios, trabajo organizado por áreas y blog.', href: 'https://www.spaceventos.com/', linkLabel: 'Visitar spaceventos.com' },
-                { name: 'Bello Monte', gallery: 'bellomonte', image: 'bellomonte/bellomonte-00.webp', stack: 'Sitio para cliente · Netlify', text: 'Sitio de una asociación civil que recupera el antiguo cine de Monte Quemado (Argentina) como centro cultural: proyecto, galería, cartelera, historias y formas de colaborar. Hecho a través de Space Panamá.', href: 'https://bellomonte.com.ar/', linkLabel: 'Visitar bellomonte.com.ar' },
+                { name: 'Bello Monte', gallery: 'bellomonte', image: 'bellomonte/bellomonte-00.webp', stack: 'HTML · CSS · JavaScript · Netlify', text: 'Sitio para un cliente del estudio: una asociación civil que recupera el antiguo cine de Monte Quemado (Argentina) como centro cultural. Estático y sin frameworks, con pruebas en Python y Node.js. Lighthouse 100 en accesibilidad, buenas prácticas y SEO (auditoría del 10/12/2026).', href: 'https://bellomonte.com.ar/', linkLabel: 'Visitar bellomonte.com.ar' },
             ],
         },
         employer: {

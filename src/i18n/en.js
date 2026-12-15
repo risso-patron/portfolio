@@ -68,7 +68,7 @@ export default {
             { route: 'spaceos', name: 'SpaceOS', kind: 'Internal operations system · Space Panamá', year: '2026', status: 'In use · private', stack: 'Next.js · TypeScript · Supabase' },
             { route: 'saldo', name: 'SALDO', kind: 'Own product · personal finance', year: '2025–26', status: 'Public demo', stack: 'React · Supabase · Vitest' },
             { route: 'comparo360', name: 'Comparo360', kind: 'Own product · software comparisons', year: '2026', status: 'Live', stack: 'Astro · TypeScript · SEO' },
-            { anchor: 'space', name: 'Websites with Space Panamá', kind: 'Studio website and Bello Monte', year: '2026', status: 'Live', stack: 'Next.js · TypeScript · Netlify' },
+            { anchor: 'space', name: 'Websites with Space Panamá', kind: 'Studio website and Bello Monte', year: '2026', status: 'Live', stack: 'Next.js · HTML/CSS/JS' },
             { anchor: 'employer', name: 'Company websites', kind: 'Previous job · four sites', year: '2025–26', status: 'Live', stack: 'Next.js · React · HTML/CSS/JS' },
         ],
         earlyLabel: 'Early projects (2025)',
@@ -109,7 +109,7 @@ export default {
                 'I build the digital products for Space Panamá, a creative studio: SpaceOS, used by the team, the studio’s website and the sites the studio delivers to its clients.',
             items: [
                 { name: 'Space Panamá', gallery: 'spaceweb', image: 'space-web/space-web-00.webp', stack: 'Next.js · React · TypeScript · Vercel', text: 'The studio’s website: an editorial site with services, work grouped by discipline and a blog.', href: 'https://www.spaceventos.com/', linkLabel: 'Visit spaceventos.com' },
-                { name: 'Bello Monte', gallery: 'bellomonte', image: 'bellomonte/bellomonte-00.webp', stack: 'Client site · Netlify', text: 'Website for a non-profit restoring the old cinema of Monte Quemado (Argentina) as a cultural center: project, gallery, events, stories and ways to help. Built through Space Panamá.', href: 'https://bellomonte.com.ar/', linkLabel: 'Visit bellomonte.com.ar' },
+                { name: 'Bello Monte', gallery: 'bellomonte', image: 'bellomonte/bellomonte-00.webp', stack: 'HTML · CSS · JavaScript · Netlify', text: 'A site for one of the studio’s clients: a non-profit restoring the old cinema of Monte Quemado (Argentina) as a cultural center. Static, no frameworks, tested with Python and Node.js. Lighthouse 100 for accessibility, best practices and SEO (audit of 10 Dec 2026).', href: 'https://bellomonte.com.ar/', linkLabel: 'Visit bellomonte.com.ar' },
             ],
         },
         employer: {
