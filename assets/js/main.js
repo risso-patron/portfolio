@@ -44,6 +44,8 @@
         homepower: ['homepower-00', 'homepower-01', 'homepower-02', 'homepower-03', 'homepower-04'].map((n) => `${P}homepowerpty.com/${n}.webp`),
         hostpro: ['hostpropanama-desktop', 'hostpro-01', 'hostpro-02', 'hostpro-03', 'hostpro-04'].map((n) => `${P}hostpropanama.com/${n}.webp`),
         provivir: ['provivir-desktop', 'provivir-mobile'].map((n) => `${P}provivirpanama.com/${n}.webp`),
+        spaceweb: [`${P}space-web/space-web-desktop.webp`],
+        bellomonte: ['bellomonte-desktop', 'bellomonte-mobile'].map((n) => `${P}bellomonte/${n}.webp`),
     };
 
     const dialog = document.querySelector('.lightbox');

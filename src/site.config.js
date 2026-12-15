@@ -64,6 +64,8 @@ export const PUBLIC_COPY = [
     'assets/images/projects/homepowerpty.com',
     'assets/images/projects/hostpropanama.com',
     'assets/images/projects/provivirpanama.com',
+    'assets/images/projects/space-web',
+    'assets/images/projects/bellomonte',
     'assets/images/jorge_luis_hero.webp',
     'jorgeluis_CV/index.html',
     'jorgeluis_CV/styles.css',

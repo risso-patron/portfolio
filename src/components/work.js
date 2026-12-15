@@ -40,7 +40,11 @@ export function workRow(row, index, ctx) {
                 </li>`;
 }
 
-/** Tarjeta compacta de un sitio del empleo anterior, con galería accesible. */
+/**
+ * Tarjeta compacta de un sitio, con galería accesible.
+ * `href` + `linkLabel` son opcionales: solo se enlaza un sitio cuando hay
+ * permiso para mostrarlo públicamente.
+ */
 export function siteItem(item, ctx) {
     const label = `${ctx.t.ui.gallery.open} ${item.name}`;
     return `
@@ -51,7 +55,8 @@ export function siteItem(item, ctx) {
                     </button>
                     <h4 class="site-name">${item.name}</h4>
                     <p class="site-stack">${item.stack}</p>
-                    <p class="site-text">${item.text}</p>
+                    <p class="site-text">${item.text}</p>${item.href ? `
+                    <p class="site-link">${externalLink({ href: item.href, label: item.linkLabel }, ctx)}</p>` : ''}
                 </li>`;
 }
 
